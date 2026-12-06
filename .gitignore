@@ -1,0 +1,9 @@
+# Ignore every file and folder by default.
+*
+
+# Keep only this repository's root-level Python projects and this rule file.
+!/*.py
+!/.gitignore
+
+# Explicitly exclude the unfinished project.
+/notes_manager.py
