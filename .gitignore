@@ -4,6 +4,7 @@
 # Keep only this repository's root-level Python projects and this rule file.
 !/*.py
 !/.gitignore
+!/README.md
 
 # Explicitly exclude the unfinished project.
 /notes_manager.py
